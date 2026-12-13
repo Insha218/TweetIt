@@ -1,0 +1,12 @@
+# Private environment settings
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# System files
+.DS_Storeuploads/

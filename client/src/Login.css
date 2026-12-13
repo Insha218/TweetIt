@@ -1,0 +1,32 @@
+.login-card {
+  text-align: center;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.forgot-link {
+  text-align: right;
+  margin-top: -8px;
+}
+
+.forgot-link button,
+.footer-text button {
+  background: none;
+  border: none;
+  color: #2563EB;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.forgot-link button:hover,
+.footer-text button:hover {
+  text-decoration: underline;
+}
+
+.login-card .footer-text {
+  margin-top: 22px;
+}

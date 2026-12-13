@@ -1,0 +1,175 @@
+
+/* PROFILE PAGE BACKGROUND */
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 15% 15%, #dceaff 0, transparent 35%),
+    radial-gradient(circle at 85% 85%, #d8e7fa 0, transparent 35%),
+    linear-gradient(135deg, #f5f8fd, #eaf0f9);
+}
+
+/* MAIN PROFILE CARD */
+.profile-card {
+  width: 100%;
+  max-width: 540px;
+  padding: 42px 38px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e1e9f4;
+  border-radius: 24px;
+  box-shadow:
+    0 15px 45px rgba(35, 57, 91, 0.09),
+    0 3px 10px rgba(35, 57, 91, 0.04);
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  box-shadow:
+    0 20px 55px rgba(35, 57, 91, 0.13);
+}
+
+/* LOGO */
+.profile-card .tweetit-logo {
+  width: 175px;
+  max-width: 75%;
+  height: auto;
+  margin: 0 auto 18px;
+  display: block;
+}
+
+/* PROFILE HEADING */
+.profile-card h2 {
+  color: #23395b;
+  font-size: 30px;
+  font-weight: 750;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+/* PROFILE INFORMATION */
+.profile-card .subtitle {
+  color: #718096;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+/* NOTIFICATION SETTINGS CARD */
+.profile-notification-section {
+  margin-top: 32px;
+  padding: 26px 22px;
+  border: 1px solid #dce7f5;
+  border-radius: 19px;
+  background: linear-gradient(
+    145deg,
+    #f5f9ff,
+    #eaf2fc
+  );
+  text-align: center;
+}
+
+/* NOTIFICATION HEADING */
+.profile-notification-section h3 {
+  color: #23395b;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* NOTIFICATION DESCRIPTION */
+.profile-notification-section .subtitle {
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+/* NOTIFICATION STATUS */
+.profile-notification-section > p:not(.subtitle) {
+  color: #405776;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 18px 0;
+}
+
+/* ENABLE / DISABLE BUTTON */
+.profile-notification-section .home-button {
+  width: 100%;
+  max-width: 340px;
+  min-height: 53px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #23395b;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.profile-notification-section .home-button:hover:not(:disabled) {
+  background: #31547f;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(35, 57, 91, 0.18);
+}
+
+.profile-notification-section .home-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* SUCCESS / ERROR MESSAGE */
+.profile-card .message {
+  margin: 18px 0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #f0f5fc;
+  color: #405776;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* BACK TO HOME */
+.profile-card .back-button {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 10px 22px;
+  border: 1px solid #dce6f2;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #456987;
+  font-size: 15px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.profile-card .back-button:hover {
+  background: #edf4fc;
+  border-color: #b8cce5;
+  color: #23395b;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+  .profile-page {
+    padding: 22px 14px;
+  }
+
+  .profile-card {
+    padding: 30px 20px;
+    border-radius: 19px;
+  }
+
+  .profile-card h2 {
+    font-size: 26px;
+  }
+
+  .profile-notification-section {
+    padding: 22px 16px;
+  }
+}

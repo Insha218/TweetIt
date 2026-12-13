@@ -1,0 +1,1058 @@
+
+/* =========================================
+   TWEETIT — MIDNIGHT NAVY & IVORY THEME
+   OPTION 2 — FEATURED CARDS + QUICK ACCESS
+========================================= */
+
+/* THEME COLORS */
+
+:root {
+  --background: #F5F6F8;
+  --white: #FFFFFF;
+  --navy: #23395B;
+  --navy-dark: #17243A;
+  --slate-blue: #547A91;
+  --slate-light: #DCE6ED;
+  --text: #29384B;
+  --muted: #8491A0;
+  --border: #E1E6EC;
+  --shadow: rgba(35, 57, 91, 0.09);
+}
+
+/* GLOBAL RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* PAGE BACKGROUND */
+
+.page,
+.home-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      #E8EDF3 0%,
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      #E4EBF1 0%,
+      transparent 35%
+    ),
+    var(--background);
+}
+
+/* REGISTRATION / LOGIN CARDS */
+
+.register-card,
+.home-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 25px 40px 40px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 15px 45px var(--shadow);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.register-card:hover,
+.home-card:hover {
+  box-shadow: 0 20px 55px rgba(35, 57, 91, 0.13);
+}
+
+/* LOGO */
+
+.tweetit-logo {
+  display: block;
+  width: 200px;
+  height: 100px;
+  object-fit: contain;
+  margin: 0 auto 10px;
+}
+
+/* HEADINGS */
+
+.register-card h1 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--navy);
+}
+
+.register-card h2,
+.home-card h2 {
+  font-size: 27px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 28px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* =========================================
+   HOME PAGE — OPTION 2
+========================================= */
+
+.home-page {
+  padding: 35px 20px;
+}
+
+/* WIDER HOME CARD */
+
+.home-page .home-card {
+  width: 100%;
+  max-width: 760px;
+  padding: 35px 45px 38px;
+  border-radius: 24px;
+  background: var(--white);
+}
+
+/* HOME LOGO */
+
+.home-card .tweetit-logo {
+  width: 185px;
+  height: 95px;
+  margin-bottom: 5px;
+}
+
+/* HOME LABEL */
+
+.home-label {
+  color: var(--slate-blue);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+/* HOME HEADING */
+
+.home-card h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.home-card .subtitle {
+  margin-bottom: 27px;
+  font-size: 15px;
+}
+
+/* MAIN NAVIGATION WRAPPER */
+
+.home-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+  width: 100%;
+  max-width: none;
+  margin: 25px auto 0;
+}
+
+/* FEATURED CREATION GRID */
+
+.home-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+}
+
+/* FEATURED CARDS */
+
+.home-featured-button {
+  width: 100%;
+  min-height: 165px;
+  padding: 22px 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: 1px solid var(--navy);
+  border-radius: 16px;
+
+  background: var(--navy);
+  color: var(--white);
+
+  text-align: center;
+  box-shadow: 0 7px 20px rgba(35, 57, 91, 0.12);
+}
+
+.home-featured-button:nth-child(2) {
+  background: #31547F;
+  border-color: #31547F;
+}
+
+/* FEATURED CARD ICON */
+
+.home-action-icon {
+  display: block;
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 3px;
+}
+
+/* FEATURED CARD TITLE */
+
+.home-action-title {
+  display: block;
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* FEATURED CARD DESCRIPTION */
+
+.home-action-description {
+  display: block;
+  color: #DCE6F1;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* FEATURED CARD HOVER */
+
+.home-featured-button:hover {
+  background: var(--slate-blue);
+  border-color: var(--slate-blue);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(35, 57, 91, 0.19);
+}
+
+.home-featured-button:nth-child(2):hover {
+  background: var(--slate-blue);
+  border-color: var(--slate-blue);
+}
+
+/* QUICK ACCESS SECTION */
+
+.home-quick-section {
+  width: 100%;
+  text-align: left;
+}
+
+/* QUICK ACCESS HEADING */
+
+.home-quick-heading {
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  padding-left: 2px;
+}
+
+/* QUICK ACCESS GRID */
+
+.home-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  width: 100%;
+}
+
+/* QUICK ACCESS BUTTONS */
+
+.home-quick-button {
+  min-height: 65px;
+  width: 100%;
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+
+  background: #F7F9FC;
+  color: var(--navy);
+
+  border: 1px solid #E1E8F1;
+  border-radius: 12px;
+
+  font-size: 13px;
+  font-weight: 650;
+  text-align: left;
+
+  box-shadow: none;
+}
+
+/* QUICK ACCESS ICONS */
+
+.home-quick-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #E8EEF6;
+  border-radius: 10px;
+
+  font-size: 19px;
+}
+
+/* QUICK ACCESS HOVER */
+
+.home-quick-button:hover {
+  background: #EDF3FA;
+  border-color: #B8CBDD;
+  color: var(--navy-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(35, 57, 91, 0.07);
+}
+
+/* BACK TO SIGN UP */
+
+.home-return-button {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-height: 49px;
+
+  margin: 0;
+  padding: 13px 18px;
+
+  background: transparent;
+  color: var(--navy);
+
+  border: 1px solid var(--slate-blue);
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.home-return-button:hover {
+  background: var(--slate-light);
+  border-color: var(--navy);
+}
+
+/* DISABLED BUTTONS */
+
+.home-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================
+   FORMS
+========================================= */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+/* INPUT FIELDS */
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #FAFBFC;
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #A0AAB5;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--slate-blue);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(84, 122, 145, 0.12);
+}
+
+/* TEXTAREA */
+
+textarea {
+  width: 100%;
+  min-height: 140px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #FAFBFC;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+/* FORM BUTTONS */
+
+form > button {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 7px;
+  box-shadow: 0 5px 15px var(--shadow);
+}
+
+form > button:hover {
+  background: var(--slate-blue);
+  transform: translateY(-2px);
+}
+
+form > button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* PASSWORD FIELD */
+
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-container input {
+  padding-right: 75px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  color: var(--slate-blue);
+  border: none;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.toggle-password:hover {
+  background: transparent;
+  color: var(--navy);
+}
+
+/* MESSAGES AND FOOTERS */
+
+.message {
+  margin-top: 20px;
+  color: var(--slate-blue);
+  font-size: 14px;
+  text-align: center;
+}
+
+.footer-text {
+  color: var(--slate-blue);
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 25px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.footer-text:hover {
+  color: var(--navy-dark);
+}
+
+/* BACK BUTTON */
+
+.back-button {
+  background: transparent;
+  color: var(--slate-blue);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  color: var(--navy);
+  text-decoration: underline;
+}
+
+/* =========================================
+   AUDIO TWEET NAVIGATION
+========================================= */
+
+.audio-nav-button {
+  display: block !important;
+  margin: 15px auto 0 !important;
+  padding: 13px 22px !important;
+  background: var(--navy) !important;
+  color: var(--white) !important;
+  border: 1px solid var(--navy) !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+.audio-nav-button:hover {
+  background: var(--slate-blue) !important;
+  border-color: var(--slate-blue) !important;
+  color: var(--white) !important;
+}
+
+.audio-upload-button {
+  background: var(--slate-light) !important;
+  color: var(--navy) !important;
+  border: 1px solid #C5D5E1 !important;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.audio-upload-button:hover {
+  background: var(--slate-blue) !important;
+  color: var(--white) !important;
+}
+
+/* MAIN NAVIGATION */
+
+.main-navigation-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 420px;
+  margin: 25px auto;
+}
+
+.main-navigation-buttons .audio-nav-button {
+  width: 100%;
+  min-height: 58px;
+  margin: 0 !important;
+  padding: 15px 20px !important;
+  font-size: 15px !important;
+}
+
+/* =========================================
+   FEED PAGE
+========================================= */
+
+.feed-page {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--navy);
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: var(--white);
+  padding: 22px 8%;
+  border-bottom: 1px solid var(--border);
+}
+
+.feed-header h1 {
+  color: var(--navy);
+  font-size: 28px;
+}
+
+.feed-header p {
+  margin-top: 5px;
+  color: var(--slate-blue);
+  font-size: 13px;
+}
+
+.feed-back-button,
+.subscription-back-button {
+  background: var(--navy);
+  color: var(--white);
+  border: 1px solid var(--navy);
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.feed-back-button:hover,
+.subscription-back-button:hover {
+  background: var(--slate-blue);
+  border-color: var(--slate-blue);
+}
+
+.feed-container {
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.feed-container h2 {
+  margin-bottom: 22px;
+  font-size: 23px;
+  color: var(--navy);
+}
+
+.tweet-card {
+  background: var(--white);
+  padding: 22px;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 4px 15px var(--shadow);
+}
+
+.tweet-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--slate-blue);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tweet-user h3 {
+  font-size: 15px;
+  color: var(--navy);
+}
+
+.tweet-user p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tweet-text {
+  margin: 20px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.tweet-audio {
+  margin: 18px 0;
+}
+
+.tweet-audio audio {
+  width: 100%;
+  accent-color: var(--slate-blue);
+}
+
+.tweet-date {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* DELETE TWEET BUTTON */
+
+.delete-tweet-button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: 1px solid #E3B8BC;
+  border-radius: 9px;
+  background: #FFF5F5;
+  color: #A33C47;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.delete-tweet-button:hover {
+  background: #FCE6E8;
+  border-color: #D9989F;
+}
+
+/* =========================================
+   SUBSCRIPTION PAGE
+========================================= */
+
+.subscription-page {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--navy);
+  padding: 30px 20px;
+}
+
+.subscription-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.subscription-header h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+  color: var(--navy);
+}
+
+.subscription-header p {
+  color: var(--slate-blue);
+}
+
+.subscription-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.subscription-container > h2 {
+  font-size: 30px;
+  color: var(--navy);
+}
+
+.subscription-subtitle {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+.subscription-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.subscription-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 5px 18px var(--shadow);
+  transition: 0.25s ease;
+}
+
+.subscription-card:hover {
+  border-color: var(--slate-blue);
+  transform: translateY(-3px);
+}
+
+.subscription-card h3 {
+  font-size: 22px;
+  color: var(--navy);
+}
+
+.subscription-card h2 {
+  font-size: 30px;
+  color: var(--slate-blue);
+  margin: 12px 0;
+}
+
+.subscription-card p {
+  color: var(--muted);
+}
+
+.plan-feature {
+  margin: 25px 0;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.subscription-card button {
+  background: var(--navy);
+  color: var(--white);
+  border: 1px solid var(--navy);
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.subscription-card button:hover {
+  background: var(--slate-blue);
+  border-color: var(--slate-blue);
+}
+
+.selected-plan-message {
+  margin-top: 25px;
+  font-weight: 600;
+  color: var(--slate-blue);
+}
+
+.subscription-back-button {
+  margin-top: 30px;
+}
+
+/* =========================================
+   LANGUAGE SELECTOR
+========================================= */
+
+.register-card,
+.home-card {
+  position: relative;
+}
+
+.language-selector {
+  position: absolute;
+  top: 22px;
+  left: 25px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  z-index: 2;
+}
+
+.language-selector label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #263D5D;
+  white-space: nowrap;
+}
+
+.language-selector select {
+  width: 108px;
+  height: 36px;
+  padding: 6px 10px 6px 9px;
+
+  border: 1px solid #D5DFEB;
+  border-radius: 7px;
+
+  background-color: #F7F9FC;
+  color: #263D5D;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  cursor: pointer;
+  outline: none;
+
+  appearance: none;
+  -webkit-appearance: none;
+
+  background-image:
+    linear-gradient(45deg, transparent 50%, #263D5D 50%),
+    linear-gradient(135deg, #263D5D 50%, transparent 50%);
+
+  background-position:
+    calc(100% - 15px) center,
+    calc(100% - 10px) center;
+
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+
+  transition: all 0.2s ease;
+}
+
+.language-selector select:hover,
+.language-selector select:focus {
+  border-color: #547A91;
+  background-color: #FFFFFF;
+}
+
+/* =========================================
+   PASSWORD EYE ICON
+========================================= */
+
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-container input {
+  width: 100%;
+  padding-right: 48px;
+}
+
+.password-container .password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+
+  width: auto;
+  height: auto;
+  padding: 5px;
+
+  border: none;
+  background: transparent;
+  box-shadow: none;
+
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+  .register-card,
+  .home-card {
+    padding: 28px 22px;
+  }
+
+  .register-card h2,
+  .home-card h2 {
+    font-size: 24px;
+  }
+
+  .feed-header {
+    padding: 18px 20px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .feed-container {
+    margin: 22px auto;
+  }
+
+  .tweet-card {
+    padding: 17px;
+  }
+
+  /* HOME PAGE MOBILE */
+
+  .home-page .home-card {
+    max-width: 100%;
+    padding: 32px 21px;
+  }
+
+  .home-card .tweetit-logo {
+    width: 155px;
+    height: 85px;
+  }
+
+  .home-card h2 {
+    font-size: 25px;
+  }
+
+  .home-featured-grid {
+    gap: 12px;
+  }
+
+  .home-featured-button {
+    min-height: 145px;
+    padding: 17px 10px;
+  }
+
+  .home-action-icon {
+    font-size: 30px;
+  }
+
+  .home-action-title {
+    font-size: 14px;
+  }
+
+  .home-action-description {
+    font-size: 11px;
+  }
+
+  .home-quick-grid {
+    gap: 10px;
+  }
+
+  .home-quick-button {
+    min-height: 60px;
+    padding: 10px;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .home-quick-icon {
+    width: 31px;
+    height: 31px;
+    font-size: 17px;
+  }
+}
+
+/* VERY SMALL SCREENS */
+
+@media (max-width: 380px) {
+
+  .home-featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-featured-button {
+    min-height: 125px;
+  }
+
+  .home-quick-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-quick-button {
+    min-height: 55px;
+  }
+}
+
+/* LANGUAGE SELECTOR MOBILE POSITION */
+
+@media (max-width: 480px) {
+
+  .language-selector {
+    top: 16px;
+    left: 10px;
+    gap: 5px;
+  }
+
+  .language-selector label,
+  .language-selector select {
+    font-size: 11px;
+  }
+
+  .main-navigation-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .main-navigation-buttons .audio-nav-button:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .main-navigation-buttons .audio-nav-button:first-child {
+    white-space: normal;
+  }
+
+  .tweetit-logo {
+    max-width: 100%;
+  }
+}
