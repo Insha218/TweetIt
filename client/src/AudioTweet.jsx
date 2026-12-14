@@ -1,5 +1,6 @@
 
 import { useState } from 'react'
+import API_BASE_URL from './api'
 
 function AudioTweet({ t, onBack }) {
   const [email, setEmail] = useState('')
@@ -16,7 +17,7 @@ function AudioTweet({ t, onBack }) {
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/audio/send-otp',
+        `${API_BASE_URL}/api/audio/send-otp`,
         {
           method: 'POST',
           headers: {
@@ -47,7 +48,7 @@ function AudioTweet({ t, onBack }) {
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/audio/verify-otp',
+        `${API_BASE_URL}/api/audio/verify-otp`,
         {
           method: 'POST',
           headers: {
@@ -95,7 +96,7 @@ function AudioTweet({ t, onBack }) {
       formData.append('audio', audioFile)
 
       const response = await fetch(
-        'http://localhost:5050/api/audio/upload',
+        `${API_BASE_URL}/api/audio/upload`,
         {
           method: 'POST',
           headers: {

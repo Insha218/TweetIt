@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import './Profile.css'
-
+import API_BASE_URL from './api'
 function Profile({ t, currentUser, onBack }) {
   const [notificationsEnabled, setNotificationsEnabled] = useState(false)
   const [loading, setLoading] = useState(true)
@@ -13,7 +13,7 @@ function Profile({ t, currentUser, onBack }) {
     async function fetchSettings() {
       try {
         const response = await fetch(
-          'http://localhost:5050/api/auth/notification-settings',
+          `${API_BASE_URL}/api/auth/notification-settings`,
           {
             headers: {
               Authorization: `Bearer ${currentUser.token}`,
@@ -67,7 +67,7 @@ function Profile({ t, currentUser, onBack }) {
       setSaving(true)
 
       const response = await fetch(
-        'http://localhost:5050/api/auth/notification-settings',
+       `${API_BASE_URL}/api/auth/notification-settings`,
         {
           method: 'PUT',
           headers: {

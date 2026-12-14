@@ -1,5 +1,6 @@
 
 import { useState } from 'react'
+import API_BASE_URL from './api'
 
 function Subscription({ t, onBack, currentUser, setCurrentUser }) {
   const [selectedPlan, setSelectedPlan] = useState('')
@@ -58,7 +59,7 @@ function Subscription({ t, onBack, currentUser, setCurrentUser }) {
 
       // Create an order on the backend
       const orderResponse = await fetch(
-        'http://localhost:5050/api/subscription/create-order',
+        `${API_BASE_URL}/api/subscription/create-order`,
         {
           method: 'POST',
           headers: {
@@ -93,7 +94,7 @@ function Subscription({ t, onBack, currentUser, setCurrentUser }) {
             setSelectedPlan(t.verifyingPayment)
 
             const verifyResponse = await fetch(
-              'http://localhost:5050/api/subscription/verify-payment',
+              `${API_BASE_URL}/api/subscription/verify-payment`,
               {
                 method: 'POST',
                 headers: {

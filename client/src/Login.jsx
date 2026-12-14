@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import './Login.css'
+import API_BASE_URL from './api'
 
 function Login({ t, language, setLanguage, onSignUp, onForgotPassword, onLoginSuccess }) {
   const [showPassword, setShowPassword] = useState(false)
@@ -20,7 +21,7 @@ const [verifyLoading, setVerifyLoading] = useState(false)
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/auth/login',
+        `${API_BASE_URL}/api/auth/login`,
         {
           method: 'POST',
           headers: {
@@ -63,7 +64,7 @@ onLoginSuccess({
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/auth/verify-login-otp',
+        `${API_BASE_URL}/api/auth/verify-login-otp`,
         {
           method: 'POST',
           headers: {

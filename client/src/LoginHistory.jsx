@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from 'react'
+import API_BASE_URL from './api'
 
 function LoginHistory({ currentUser, onBack }) {
   const [history, setHistory] = useState([])
@@ -10,7 +11,7 @@ function LoginHistory({ currentUser, onBack }) {
     async function fetchLoginHistory() {
       try {
         const response = await fetch(
-          'http://localhost:5050/api/auth/login-history',
+          `${API_BASE_URL}/api/auth/login-history`,
           {
             headers: {
               Authorization: `Bearer ${currentUser.token}`,

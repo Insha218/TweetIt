@@ -9,6 +9,7 @@ import TextTweet from './TextTweet'
 import Subscription from './Subscription'
 import LoginHistory from './LoginHistory'
 import Profile from './Profile'
+import API_BASE_URL from './api'
 
 function App() {
   const [page, setPage] = useState('register')
@@ -77,7 +78,7 @@ function generatePassword() {
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/auth/register',
+`${API_BASE_URL}/api/auth/register`,
         {
           method: 'POST',
           headers: {
@@ -116,7 +117,7 @@ function generatePassword() {
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/auth/forgot-password',
+        `${API_BASE_URL}/api/auth/forgot-password`,
         {
           method: 'POST',
           headers: {
@@ -151,7 +152,7 @@ function generatePassword() {
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/auth/reset-password',
+        `${API_BASE_URL}/api/auth/reset-password`,
         {
           method: 'POST',
           headers: {

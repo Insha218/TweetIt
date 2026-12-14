@@ -1,5 +1,6 @@
 
 import { useState } from 'react'
+import API_BASE_URL from './api'
 
 function TextTweet({ currentUser, onBack }) {
   const [text, setText] = useState('')
@@ -25,7 +26,7 @@ function TextTweet({ currentUser, onBack }) {
 
     try {
       const response = await fetch(
-        'http://localhost:5050/api/tweets',
+        `${API_BASE_URL}/api/tweets`,
         {
           method: 'POST',
           headers: {

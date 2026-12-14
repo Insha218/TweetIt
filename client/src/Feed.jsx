@@ -1,5 +1,6 @@
 
 import { useEffect, useRef, useState } from 'react'
+import API_BASE_URL from './api'
 
 function Feed({ t, onBack, currentUser }) {
   const [tweets, setTweets] = useState([])
@@ -22,7 +23,7 @@ function Feed({ t, onBack, currentUser }) {
     async function fetchTweets() {
       try {
         const response = await fetch(
-          'http://localhost:5050/api/tweets'
+          `${API_BASE_URL}/api/tweets`
         )
 
         const data = await response.json()
@@ -51,7 +52,7 @@ function Feed({ t, onBack, currentUser }) {
 
       try {
         const response = await fetch(
-          'http://localhost:5050/api/auth/notification-settings',
+          `${API_BASE_URL}/api/auth/notification-settings`,
           {
             headers: {
               Authorization: `Bearer ${currentUser.token}`,
@@ -141,7 +142,7 @@ function Feed({ t, onBack, currentUser }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5050/api/tweets/${tweetId}`,
+        `${API_BASE_URL}/api/tweets/${tweetId}`,
         {
           method: 'DELETE',
           headers: {
@@ -285,7 +286,7 @@ function Feed({ t, onBack, currentUser }) {
                 <div className="tweet-audio">
                   <audio
                     controls
-                    src={`http://localhost:5050/uploads/${encodeURIComponent(tweet.audio)}`}
+                    src={`${API_BASE_URL}/uploads/${encodeURIComponent(tweet.audio)}`}
                   />
                 </div>
               )}
