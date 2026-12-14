@@ -947,19 +947,24 @@ app.get("/api/auth/login-history", async (req, res) => {
   }
 });
 
-// Test Gmail connection
+
+// Test email service using Resend
 app.get("/api/test-email", async (req, res) => {
   try {
-    await transporter.verify();
+    await transporter.sendMail({
+      to: process.env.EMAIL_USER,
+      subject: "TweetIt - Resend Test",
+      text: "Congratulations! Your TweetIt email system is working successfully with Resend.",
+    });
 
     res.json({
-      message: "Gmail connection successful!",
+      message: "Resend email sent successfully!",
     });
   } catch (error) {
-    console.error("Email connection error:", error.message);
+    console.error("Resend email error:", error.message);
 
     res.status(500).json({
-      message: "Gmail connection failed.",
+      message: "Resend email failed.",
     });
   }
 });
@@ -968,7 +973,6 @@ app.get("/api/test-email", async (req, res) => {
 app.get("/api/send-test-email", async (req, res) => {
   try {
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
       to: process.env.EMAIL_USER,
       subject: "TweetIt - Test Email",
       text: "Congratulations! Your TweetIt email system is working successfully.",
