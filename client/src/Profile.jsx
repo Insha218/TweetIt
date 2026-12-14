@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react'
-import './Profile.css'
+import './profile.css'
 import API_BASE_URL from './api'
 function Profile({ t, currentUser, onBack }) {
   const [notificationsEnabled, setNotificationsEnabled] = useState(false)
